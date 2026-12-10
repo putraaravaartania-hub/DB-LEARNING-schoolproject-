@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabel dan Relasi | DB Learning</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DB <span>LEARNING</span></h2>
+    </nav>
+</header>
+
+<main>
+    <section class="materi halaman-materi">
+
+        <p class="subtitle">MATERI 03</p>
+
+        <!-- PEMBUKA -->
+        <div class="materi-section">
+            <h2>Tabel dan Relasi</h2>
+            <p>
+                Dalam database, tabel digunakan untuk menyimpan data,
+                sedangkan relasi berfungsi menghubungkan beberapa tabel
+                agar informasi dapat saling berkaitan.
+            </p>
+        </div>
+
+        <!-- ENTITAS -->
+        <div class="materi-section">
+            <h3>1. Pengertian Entitas</h3>
+            <p>
+                Entitas adalah objek yang dapat dibedakan dan memiliki
+                informasi tertentu di dalam database. Setiap entitas
+                mempunyai atribut sebagai penjelasnya.
+            </p>
+
+            <p><b>Contoh entitas:</b></p>
+            <ul>
+                <li>Fisik: Siswa, Guru, Buku, dan Kendaraan.</li>
+                <li>Abstrak: Jurusan, Mata Pelajaran, dan Departemen.</li>
+                <li>Peristiwa: Pembelian, Penjualan, dan Peminjaman.</li>
+            </ul>
+
+            <p>
+                Entitas juga dibagi menjadi dua jenis, yaitu
+                <b>Strong Entity</b> yang dapat berdiri sendiri dan
+                <b>Weak Entity</b> yang bergantung pada entitas lain.
+            </p>
+        </div>
+
+        <!-- ERD -->
+        <div class="materi-section">
+            <h3>2. Pengertian ERD</h3>
+            <p>
+                ERD (Entity Relationship Diagram) adalah diagram
+                yang digunakan untuk menggambarkan hubungan
+                antara entitas dalam sebuah database.
+            </p>
+
+            <p><b>Simbol-Simbol ERD:</b></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Simbol</th>
+                        <th>Fungsi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Persegi Panjang</td>
+                        <td>Menunjukkan entitas.</td>
+                    </tr>
+                    <tr>
+                        <td>Belah Ketupat</td>
+                        <td>Menunjukkan hubungan atau relasi.</td>
+                    </tr>
+                    <tr>
+                        <td>Oval</td>
+                        <td>Menunjukkan atribut.</td>
+                    </tr>
+                    <tr>
+                        <td>Garis</td>
+                        <td>Menghubungkan setiap komponen ERD.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ATRIBUT -->
+        <div class="materi-section">
+            <h3>3. Pengertian Atribut</h3>
+            <p>
+                Atribut adalah informasi atau karakteristik yang
+                dimiliki oleh suatu entitas. Dalam tabel database,
+                atribut biasanya menjadi kolom.
+            </p>
+
+            <p>
+                Contohnya, entitas Siswa memiliki atribut
+                NIS, Nama, Kelas, dan Alamat.
+            </p>
+        </div>
+
+        <!-- JENIS ATRIBUT -->
+        <div class="materi-section">
+            <h3>4. Jenis-Jenis Atribut</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Atribut</th>
+                        <th>Pengertian</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Sederhana</td>
+                        <td>Tidak dapat dibagi lagi.</td>
+                    </tr>
+                    <tr>
+                        <td>Komposit</td>
+                        <td>Dapat dibagi menjadi bagian lebih kecil.</td>
+                    </tr>
+                    <tr>
+                        <td>Multivalue</td>
+                        <td>Dapat memiliki lebih dari satu nilai.</td>
+                    </tr>
+                    <tr>
+                        <td>Derived</td>
+                        <td>Nilainya diperoleh dari perhitungan atribut lain.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                Selain itu, terdapat atribut <b>Mandatory</b>,
+                yaitu atribut yang wajib memiliki nilai dan
+                tidak boleh kosong.
+            </p>
+        </div>
+
+        <!-- KEY -->
+        <div class="materi-section">
+            <h3>5. Kunci dalam Database (Key)</h3>
+            <p>
+                Key adalah atribut yang digunakan untuk mengenali
+                data dan menghubungkan satu tabel dengan tabel lainnya.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jenis Key</th>
+                        <th>Fungsi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Primary Key</td>
+                        <td>Identitas unik untuk setiap record.</td>
+                    </tr>
+                    <tr>
+                        <td>Foreign Key</td>
+                        <td>Menghubungkan satu tabel dengan tabel lain.</td>
+                    </tr>
+                    <tr>
+                        <td>Candidate Key</td>
+                        <td>Atribut yang berpotensi menjadi Primary Key.</td>
+                    </tr>
+                    <tr>
+                        <td>Alternate Key</td>
+                        <td>Candidate Key yang tidak dipilih sebagai Primary Key.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- RELASI -->
+        <div class="materi-section">
+            <h3>6. Pengertian Relasi</h3>
+            <p>
+                Relasi adalah hubungan antara dua entitas atau lebih
+                dalam database. Relasi biasanya menggunakan kata kerja
+                untuk menjelaskan hubungan tersebut.
+            </p>
+
+            <p><b>Berdasarkan jumlah entitas:</b></p>
+            <ul>
+                <li>Unary: Hubungan suatu entitas dengan dirinya sendiri.</li>
+                <li>Binary: Hubungan antara dua entitas.</li>
+                <li>Ternary: Hubungan antara tiga entitas.</li>
+            </ul>
+        </div>
+
+        <!-- KARDINALITAS -->
+        <div class="materi-section">
+            <h3>7. Kardinalitas Relasi</h3>
+            <p>
+                Kardinalitas adalah jumlah hubungan yang dapat terjadi
+                antara satu entitas dengan entitas lainnya.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Kardinalitas</th>
+                        <th>Pengertian</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1 : 1</td>
+                        <td>Satu data berhubungan dengan satu data.</td>
+                    </tr>
+                    <tr>
+                        <td>1 : M</td>
+                        <td>Satu data berhubungan dengan banyak data.</td>
+                    </tr>
+                    <tr>
+                        <td>M : 1</td>
+                        <td>Banyak data berhubungan dengan satu data.</td>
+                    </tr>
+                    <tr>
+                        <td>M : M</td>
+                        <td>Banyak data berhubungan dengan banyak data.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                Selain kardinalitas, terdapat <b>Modality</b> yang
+                menunjukkan apakah suatu hubungan bersifat wajib
+                (Mandatory) atau tidak wajib (Optional).
+            </p>
+        </div>
+
+        <!-- CONTOH KASUS -->
+        <div class="materi-section">
+            <h3>8. Contoh Kasus Siswa dan Kelas</h3>
+            <p>
+                Dalam database sekolah, entitas Siswa dan Kelas
+                dapat memiliki hubungan bernama "Memimpin".
+                Hubungan ini digunakan untuk menunjukkan siswa
+                yang menjadi ketua kelas.
+            </p>
+
+            <p><b>Contoh atribut:</b></p>
+            <ul>
+                <li>Siswa: NIS, Nama, dan Alamat.</li>
+                <li>Kelas: ID Kelas, Nama Kelas, dan Jurusan.</li>
+                <li>Relasi: Memimpin.</li>
+            </ul>
+
+            <p>
+                Dengan adanya relasi, informasi antara siswa
+                dan kelas dapat saling terhubung sehingga
+                pengelolaan data menjadi lebih teratur.
+            </p>
+        </div>
+
+        <!-- KESIMPULAN -->
+<div class="materi-section">
+    <h3>Kesimpulan</h3>
+    <p>
+        Entitas, atribut, dan relasi merupakan bagian penting
+        dalam perancangan database. Ketiganya membantu
+        menyusun data agar terhubung dan mudah dikelola.
+    </p>
+</div>
+
+<!-- VERIFIKASI -->
+<div class="materi-section">
+    <h3>Materi Selesai?</h3>
+    <p>Simpan progres belajarmu setelah selesai mempelajari materi ini.</p>
+
+    <button class="btn tombol-selanjutnya"
+        onclick="selesaikanMateri(3, 'sql-dasar.html')">
+        Save & Lanjut Materi Selanjutnya →
+    </button>
+
+    <button class="btn tombol-kembali"
+        onclick="selesaikanMateri(3, '../materi.html')">
+        Save & Kembali ke Menu
+    </button>
+
+</div>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 DB Learning | XI RPL</p>
+</footer>
+
+<script src="../script.js"></script>
+
+</body>
+</html>

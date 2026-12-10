@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Dasar | DB Learning</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DB <span>LEARNING</span></h2>
+    </nav>
+</header>
+
+<main>
+    <section class="materi halaman-materi">
+
+        <p class="subtitle">MATERI 04</p>
+
+        <!-- PEMBUKA -->
+        <div class="materi-section">
+            <h2>SQL Dasar</h2>
+            <p>
+                SQL (Structured Query Language) adalah bahasa
+                yang digunakan untuk mengelola dan mengakses
+                data dalam database. SQL membantu pengguna
+                membuat tabel, mengubah data, dan mengambil informasi.
+            </p>
+        </div>
+
+        <!-- PENGERTIAN SQL -->
+        <div class="materi-section">
+            <h3>1. Pengertian SQL</h3>
+            <p>
+                SQL merupakan bahasa standar yang digunakan
+                untuk berkomunikasi dengan database relasional.
+                Dengan SQL, pengguna dapat mengelola struktur
+                database serta melakukan berbagai operasi data.
+            </p>
+        </div>
+
+        <!-- TIPE DATA -->
+        <div class="materi-section">
+            <h3>2. Tipe Data SQL</h3>
+            <p>
+                Tipe data digunakan untuk menentukan jenis
+                nilai yang dapat disimpan dalam sebuah kolom.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipe Data</th>
+                        <th>Fungsi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>INTEGER</td>
+                        <td>Menyimpan bilangan bulat.</td>
+                    </tr>
+                    <tr>
+                        <td>DECIMAL</td>
+                        <td>Menyimpan angka desimal dengan ketelitian tertentu.</td>
+                    </tr>
+                    <tr>
+                        <td>FLOAT / DOUBLE</td>
+                        <td>Menyimpan angka pecahan.</td>
+                    </tr>
+                    <tr>
+                        <td>CHAR / VARCHAR</td>
+                        <td>Menyimpan teks atau karakter.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- DDL -->
+        <div class="materi-section">
+            <h3>3. Perintah DDL</h3>
+            <p>
+                DDL (Data Definition Language) adalah kelompok
+                perintah SQL yang digunakan untuk membuat dan
+                mengubah struktur database.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Perintah</th>
+                        <th>Fungsi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CREATE</td>
+                        <td>Membuat database atau tabel baru.</td>
+                    </tr>
+                    <tr>
+                        <td>ALTER</td>
+                        <td>Mengubah struktur tabel.</td>
+                    </tr>
+                    <tr>
+                        <td>RENAME</td>
+                        <td>Mengganti nama tabel atau objek database.</td>
+                    </tr>
+                    <tr>
+                        <td>DROP</td>
+                        <td>Menghapus tabel atau database.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- CONTOH SQL -->
+        <div class="materi-section">
+            <h3>4. Contoh Perintah SQL</h3>
+            <p>
+                Berikut contoh penggunaan perintah CREATE
+                untuk membuat tabel siswa.
+            </p>
+
+            <pre><code>CREATE TABLE siswa (
+    nis INT PRIMARY KEY,
+    nama VARCHAR(100),
+    kelas VARCHAR(20)
+);</code></pre>
+
+            <p>
+                Perintah tersebut membuat tabel bernama
+                <b>siswa</b> dengan tiga kolom, yaitu NIS,
+                Nama, dan Kelas.
+            </p>
+        </div>
+
+        <!-- NORMALISASI -->
+        <div class="materi-section">
+            <h3>5. Pengertian Normalisasi</h3>
+            <p>
+                Normalisasi adalah proses mengatur struktur
+                tabel database agar data lebih terorganisir.
+                Tujuannya mengurangi pengulangan data dan
+                menjaga konsistensi informasi.
+            </p>
+
+            <p><b>Manfaat normalisasi:</b></p>
+            <ul>
+                <li>Mengurangi duplikasi data.</li>
+                <li>Menjaga konsistensi informasi.</li>
+                <li>Mencegah masalah saat data ditambah, diubah, atau dihapus.</li>
+                <li>Membuat struktur database lebih teratur.</li>
+            </ul>
+        </div>
+
+        <!-- TINGKAT NORMALISASI -->
+        <div class="materi-section">
+            <h3>6. Tingkatan Normalisasi</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tingkatan</th>
+                        <th>Penjelasan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1NF</td>
+                        <td>Setiap kolom memiliki nilai yang sederhana dan tidak berulang dalam satu sel.</td>
+                    </tr>
+                    <tr>
+                        <td>2NF</td>
+                        <td>Memenuhi 1NF dan setiap atribut non-key bergantung sepenuhnya pada primary key.</td>
+                    </tr>
+                    <tr>
+                        <td>3NF</td>
+                        <td>Memenuhi 2NF dan tidak memiliki ketergantungan transitif antaratribut non-key.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- KESIMPULAN -->
+        <div class="materi-section">
+            <h3>Kesimpulan</h3>
+            <p>
+                SQL digunakan untuk mengelola database,
+                sedangkan normalisasi membantu menjaga
+                struktur dan kualitas data. Keduanya
+                penting dalam pembuatan sistem database.
+            </p>
+        </div>
+
+        <!-- NAVIGASI -->
+        <a href="tabel&relasi.html" class="btn tombol-kembali">
+            ← Materi Sebelumnya
+        </a>
+
+        <a href="../materi.html" class="btn tombol-selanjutnya">
+            Kembali ke Daftar Materi →
+        </a>
+
+        <!-- VERIFIKASI AKAN DIINTEGRASIKAN -->
+        <div class="materi-section">
+            <h3>Materi Selesai?</h3>
+            <p>
+                Simpan progres belajarmu setelah selesai
+                mempelajari materi ini.
+            </p>
+
+            <button class="btn tombol-selanjutnya"
+                    onclick="selesaikanMateri(4, '../quiz.html')">
+                Save & Lanjut ke Quiz →
+            </button>
+
+            <button class="btn tombol-kembali"
+                    onclick="selesaikanMateri(4, '../materi.html')">
+                Save & Kembali ke Menu
+            </button>
+
+           
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 DB Learning | XI RPL</p>
+</footer>
+
+<script src="../script.js"></script>
+
+</body>
+</html>

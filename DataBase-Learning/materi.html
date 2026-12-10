@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Database | DB Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DB <span>LEARNING</span></h2>
+    </nav>
+</header>
+
+<main>
+    <section class="materi halaman-materi" id="materi">
+
+        <h2>Materi Pembelajaran</h2>
+        <p>Pilih materi yang ingin kamu pelajari.</p>
+
+        <div class="materi-container">
+
+            <a href="materi/pengenalan.html" class="materi-card">
+                <h3>01</h3>
+                <h4>Pengenalan Database</h4>
+                <p>Memahami pengertian dan fungsi database.</p>
+                <div class="status-selesai" data-materi="1"></div>
+            </a>
+
+            <a href="materi/jenis-jenis.html" class="materi-card">
+                <h3>02</h3>
+                <h4>Jenis Database</h4>
+                <p>Mengenal berbagai jenis database.</p>
+                <div class="status-selesai" data-materi="2"></div>
+            </a>
+
+            <a href="materi/tabel&relasi.html" class="materi-card">
+                <h3>03</h3>
+                <h4>Tabel dan Relasi</h4>
+                <p>Memahami tabel, field, record, dan relasi.</p>
+                <div class="status-selesai" data-materi="3"></div>
+            </a>
+
+            <a href="materi/sql.dasar.html" class="materi-card">
+                <h3>04</h3>
+                <h4>SQL Dasar</h4>
+                <p>Mengenal perintah dasar SQL.</p>
+                <div class="status-selesai" data-materi="4"></div>
+            </a>
+
+            <!-- QUIZ -->
+            <a href="quiz.html" class="materi-card materi-card-quiz">
+                <h3>QUIZ</h3>
+                <h4>Quiz Database</h4>
+                <p>Uji pemahamanmu lewat 20 soal dari materi 01 sampai 04.</p>
+                <div class="quiz-status" id="quiz-status"></div>
+            </a>
+
+        </div>
+
+        <a href="index.html" class="btn tombol-kembali">
+            ← Kembali ke Home
+        </a>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 DB Learning | XI RPL</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+// Status quiz pada kartu: belum dikerjakan / sedang dikerjakan / sudah dikumpulkan
+(function () {
+    var el = document.getElementById("quiz-status");
+    var teks = "Belum dikerjakan";
+
+    try {
+        var data = JSON.parse(localStorage.getItem("dbLearningQuiz"));
+        if (data && data.jawaban) {
+            var terjawab = Object.keys(data.jawaban).filter(function (k) {
+                return String(data.jawaban[k]).trim() !== "";
+            }).length;
+
+            if (data.selesai) {
+                teks = "Sudah dikumpulkan";
+                el.classList.add("quiz-selesai");
+            } else if (terjawab > 0) {
+                teks = "Sedang dikerjakan (" + terjawab + "/20 terjawab)";
+                el.classList.add("quiz-proses");
+            }
+        }
+    } catch (e) {}
+
+    el.textContent = teks;
+})();
+</script>
+
+</body>
+</html>

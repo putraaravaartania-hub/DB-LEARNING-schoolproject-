@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Database | DB Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DB <span>LEARNING</span></h2>
+    </nav>
+</header>
+
+<main>
+    <section class="quiz-wrap">
+
+        <p class="subtitle">QUIZ</p>
+        <h2>Quiz Database</h2>
+        <p class="quiz-intro">
+            20 soal: 15 pilihan ganda dan 5 isian singkat, berdasarkan
+            materi 01 sampai 04. Jawabanmu tersimpan otomatis, jadi
+            kamu bisa melanjutkannya nanti.
+        </p>
+
+        <!-- HASIL (muncul setelah dikumpulkan) -->
+        <div id="hasil" class="quiz-hasil" hidden></div>
+
+        <!-- PROGRES -->
+        <div id="progres-box" class="quiz-progres">
+            <div class="progres-teks">
+                <span id="progres-teks">Terjawab 0 / 20</span>
+                <span id="info-lanjut" class="info-lanjut" hidden></span>
+            </div>
+            <div class="progres-bar"><div id="progres-isi"></div></div>
+        </div>
+
+        <!-- DAFTAR SOAL -->
+        <form id="form-quiz" autocomplete="off" onsubmit="return false;"></form>
+
+        <!-- TOMBOL -->
+        <div class="quiz-aksi" id="aksi-kerja">
+            <button type="button" class="btn" id="btn-kumpulkan">Kumpulkan</button>
+            <button type="button" class="btn btn-abu" id="btn-nanti">Kerjakan Nanti</button>
+        </div>
+
+        <div class="quiz-aksi" id="aksi-selesai" hidden>
+            <button type="button" class="btn" id="btn-ulangi">Ulangi Quiz</button>
+            <a href="materi.html" class="btn btn-abu">Kembali ke Menu</a>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 DB Learning | XI RPL</p>
+</footer>
+
+<script src="quiz.js"></script>
+
+</body>
+</html>
